@@ -107,15 +107,15 @@ Success Response
 POST /auth/login
 
 Request Body
-
+```
 {
   "email": "john@example.com",
   "password": "password123"
 }
-
+```
 
 Success Response
-
+```
 {
   "token": "jwt_token_here",
   "user": {
@@ -124,31 +124,31 @@ Success Response
     "email": "john@example.com"
   }
 }
-
+```
 ➤ Get Logged-in User
 
 GET /auth/user
 
 Headers
-
+```
 Authorization: Bearer <JWT_TOKEN>
-
+```
 
 Success Response
-
+```
 {
   "_id": "user_id",
   "name": "John Doe",
   "email": "john@example.com"
 }
-
+```
 📝 Task APIs
 ➤ Get All Tasks
 
 GET /tasks
 
 Success Response
-
+```
 [
   {
     "_id": "task_id",
@@ -160,13 +160,13 @@ Success Response
     "assignedTo": ["userId1", "userId2"]
   }
 ]
-
+```
 ➤ Create Task
 
 POST /tasks
 
 Request Body
-
+```
 {
   "title": "Complete MERN Project",
   "description": "Finish backend APIs",
@@ -174,54 +174,58 @@ Request Body
   "dueDate": "2026-01-20",
   "assignedTo": ["userId1"]
 }
-
+```
 
 Success Response
-
+```
 {
   "message": "Task created successfully"
 }
-
+```
 ➤ Update Task
 
 PUT /tasks/:id
 
 Request Body
-
+```
 {
   "status": "Completed"
 }
-
+```
 
 Success Response
-
+```
 {
   "message": "Task updated successfully"
 }
-
+```
 ➤ Delete Task
 
 DELETE /tasks/:id
 
 Success Response
-
+```
 {
   "message": "Task deleted successfully"
 }
-
+```
 📌 Task Status Values
-
+```
 Pending
-
+```
+```
 In Progress
-
+```
+```
 Completed
+```
 
 🛡 Error Response Format
+```
 {
   "error": "Unauthorized access"
 }
-
+```
 
 
 
